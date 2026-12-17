@@ -3,7 +3,9 @@
 
 Run around the inside of a tunnel. A wall becomes your floor as you steer through a corner, and a jump carries you over missing panels.
 
-![Starwake gameplay](Gameplay.png)
+<a href="./Gameplay.png?raw=true"><img src="./Gameplay.png" alt="Starwake gameplay" width="720"></a>
+
+[Open full-resolution gameplay screenshot](./Gameplay.png?raw=true)
 
 ## How to play
 
@@ -33,6 +35,6 @@ The C# files above are included for quick review. The ZIP contains the full proj
 
 ## Screenshots
 
-![Starwake menu](Menu.png)
+<a href="./Menu.png?raw=true"><img src="./Menu.png" alt="Starwake menu" width="720"></a>
 
-![Customization options](Customization.png)
+<a href="./Customization.png?raw=true"><img src="./Customization.png" alt="Customization options" width="720"></a>
