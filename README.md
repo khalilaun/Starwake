@@ -1,6 +1,8 @@
 # Starwake
 **A 120-level space runner** · Unity 6 · C# · Khalil Aun
 
+**[Download for Mac](https://github.com/khalilaun/Starwake/releases/download/v1.0.0/Starwake-Mac.zip)** · Unzip and open the app. Unity is not required.
+
 Run around the inside of a tunnel. A wall becomes your floor as you steer through a corner, and a jump carries you over missing panels.
 
 <a href="./Gameplay.png?raw=true"><img src="./Gameplay.png" alt="Starwake gameplay" width="720"></a>
